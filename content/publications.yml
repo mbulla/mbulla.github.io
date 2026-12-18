@@ -39,13 +39,13 @@
   arxiv: '2607.20609'
   arxiv_url: https://arxiv.org/abs/2607.20609
 - id: 133
-  title: Numerical simulations of black hole-neutron star mergers with equal and near-equal mass ratios
-  authors: I. Markin, M. Bulla & T. Dietrich
+  title: 'Optical transients from non-explosive double white-dwarf mergers: The case of a central neutron star remnant'
+  authors: Ridha Fathima M. M., A. M. R. Almeida, M. Bulla, J. G. Coelho, C. Guidorzi & J. A. Rueda
   year: 2026
-  journal: Physical Review D, Volume 114, 024008
-  publisher_url: https://doi.org/10.1103/bjs5-ytrp
-  arxiv: '2601.19405'
-  arxiv_url: https://arxiv.org/abs/2601.19405
+  journal: Journal of High Energy Astrophysics, Volume 53, 100600
+  publisher_url: https://doi.org/10.1016/j.jheap.2026.100600
+  arxiv: '2603.17505'
+  arxiv_url: https://arxiv.org/abs/2603.17505
 - id: 132
   title: Kilonova and progenitor properties of merger-driven gamma-ray bursts
   authors: P. Singh, G. Stratta, A. Rossi, P. T. H. Pang, M. Bulla, F. Ragosta, A. De Rosa, D. A. Kann & F. Cogato
@@ -55,13 +55,13 @@
   arxiv: '2512.23354'
   arxiv_url: https://arxiv.org/abs/2512.23354
 - id: 131
-  title: 'Optical transients from non-explosive double white-dwarf mergers: The case of a central neutron star remnant'
-  authors: Ridha Fathima M. M., A. M. R. Almeida, M. Bulla, J. G. Coelho, C. Guidorzi & J. A. Rueda
+  title: Numerical simulations of black hole-neutron star mergers with equal and near-equal mass ratios
+  authors: I. Markin, M. Bulla & T. Dietrich
   year: 2026
-  journal: Journal of High Energy Astrophysics, Volume 53, 100600
-  publisher_url: https://doi.org/10.1016/j.jheap.2026.100600
-  arxiv: '2603.17505'
-  arxiv_url: https://arxiv.org/abs/2603.17505
+  journal: Physical Review D, Volume 114, 024008
+  publisher_url: https://doi.org/10.1103/bjs5-ytrp
+  arxiv: '2601.19405'
+  arxiv_url: https://arxiv.org/abs/2601.19405
 - id: 130
   title: Nested, asymmetric H–He circumstellar shells in the Type Icn/Ibn SN 2024abvb
   authors: J. P. Anderson, C. Aster, M. Bulla, T.-W. Chen, M. Fraser, L. Galbany et al.
@@ -71,14 +71,6 @@
   arxiv: '2602.00389'
   arxiv_url: https://arxiv.org/abs/2602.00389
 - id: 129
-  title: 'The MARTINI platform: I. Se I–X atomic calculation and expansion opacity for early stage kilonova spectral analysis'
-  authors: M. Bezmalinovich, M. Bulla, G. Gaigalas, D. Vescovi, M. Canzari & S. Cristallo
-  year: 2026
-  journal: Astronomy & Astrophysics, Volume 708, A366
-  publisher_url: https://doi.org/10.1051/0004-6361/202556613
-  arxiv: '2602.22886'
-  arxiv_url: https://arxiv.org/abs/2602.22886
-- id: 128
   title: The hidden population of long gamma-ray bursts from compact object mergers
   authors: R. Maccary, C. Guidorzi, L. Amati, M. Bulla, S. Kobayashi, M. Maistrello, A. Rossi, G. Stratta & A. Tsvetkova
   year: 2026
@@ -86,6 +78,14 @@
   publisher_url: https://doi.org/10.1051/0004-6361/202659083
   arxiv: '2603.15531'
   arxiv_url: https://arxiv.org/abs/2603.15531
+- id: 128
+  title: 'The MARTINI platform: I. Se I–X atomic calculation and expansion opacity for early stage kilonova spectral analysis'
+  authors: M. Bezmalinovich, M. Bulla, G. Gaigalas, D. Vescovi, M. Canzari & S. Cristallo
+  year: 2026
+  journal: Astronomy & Astrophysics, Volume 708, A366
+  publisher_url: https://doi.org/10.1051/0004-6361/202556613
+  arxiv: '2602.22886'
+  arxiv_url: https://arxiv.org/abs/2602.22886
 - id: 127
   title: 'LIGO/Virgo/KAGRA Neutron Star Merger Candidate S250206dm: Zwicky Transient Facility Observations'
   authors: T. Ahumada, S. Anand, M. Bulla, V. Gupta, M. Kasliwal, R. Stein et al.
@@ -95,22 +95,6 @@
   arxiv: '2507.00357'
   arxiv_url: https://arxiv.org/abs/2507.00357
 - id: 126
-  title: 'General-relativistic radiation magnetohydrodynamics simulations of binary neutron star mergers: The influence of spin on the multimessenger picture'
-  authors: A. Neuweiler et al. (11 authors, including M. Bulla)
-  year: 2026
-  journal: Physical Review D, Volume 113, 043038
-  publisher_url: https://doi.org/10.1103/mxlf-8sbm
-  arxiv: '2510.14850'
-  arxiv_url: https://arxiv.org/abs/2510.14850
-- id: 125
-  title: Revisiting the unification of tidal disruption events with polarimetry
-  authors: H. C. I. Wichern et al. (13 authors, including M. Bulla)
-  year: 2026
-  journal: Astronomy & Astrophysics, Volume 705, A250
-  publisher_url: https://doi.org/10.1051/0004-6361/202556270
-  arxiv: '2510.27007'
-  arxiv_url: https://arxiv.org/abs/2510.27007
-- id: 124
   title: 'The Ep-Liso correlation: A new diagnostic tool for kilonova transients'
   authors: R. Farinelli, F. Cogato, M. Bulla, P. Singh, G. Stratta, A. Rossi et al.
   year: 2026
@@ -118,15 +102,15 @@
   publisher_url: https://ui.adsabs.harvard.edu/link_gateway/2026JHEAp..5100532F/PUB_HTML
   arxiv: '2601.14318'
   arxiv_url: https://ui.adsabs.harvard.edu/link_gateway/2026JHEAp..5100532F/EPRINT_HTML
-- id: 123
-  title: Challenging a binary neutron star merger interpretation of GW230529
-  authors: I. Markin, A. Puecher, M. Bulla & T. Dietrich
+- id: 125
+  title: 'General-relativistic radiation magnetohydrodynamics simulations of binary neutron star mergers: The influence of spin on the multimessenger picture'
+  authors: A. Neuweiler et al. (11 authors, including M. Bulla)
   year: 2026
-  journal: Physical Review D, Volume 113, Issue 2, id.024031, 21 pp.
-  publisher_url: https://ui.adsabs.harvard.edu/link_gateway/2026PhRvD.113b4031M/PUB_HTML
-  arxiv: '2508.08750'
-  arxiv_url: https://arxiv.org/abs/2508.08750
-- id: 122
+  journal: Physical Review D, Volume 113, 043038
+  publisher_url: https://doi.org/10.1103/mxlf-8sbm
+  arxiv: '2510.14850'
+  arxiv_url: https://arxiv.org/abs/2510.14850
+- id: 124
   title: A set of distinctive properties ruling the prompt emission of GRB 230307A and other long γ-ray bursts from compact object mergers
   authors: R. Maccary, C. Guidorzi, M. Maistrello, S. Kobayashi, M. Bulla, R. Moradi et al.
   year: 2026
@@ -134,6 +118,22 @@
   publisher_url: https://ui.adsabs.harvard.edu/link_gateway/2026JHEAp..4900456M/PUB_HTML
   arxiv: '2509.05628'
   arxiv_url: https://ui.adsabs.harvard.edu/link_gateway/2026JHEAp..4900456M/EPRINT_HTML
+- id: 123
+  title: Revisiting the unification of tidal disruption events with polarimetry
+  authors: H. C. I. Wichern et al. (13 authors, including M. Bulla)
+  year: 2026
+  journal: Astronomy & Astrophysics, Volume 705, A250
+  publisher_url: https://doi.org/10.1051/0004-6361/202556270
+  arxiv: '2510.27007'
+  arxiv_url: https://arxiv.org/abs/2510.27007
+- id: 122
+  title: Challenging a binary neutron star merger interpretation of GW230529
+  authors: I. Markin, A. Puecher, M. Bulla & T. Dietrich
+  year: 2026
+  journal: Physical Review D, Volume 113, Issue 2, id.024031, 21 pp.
+  publisher_url: https://ui.adsabs.harvard.edu/link_gateway/2026PhRvD.113b4031M/PUB_HTML
+  arxiv: '2508.08750'
+  arxiv_url: https://arxiv.org/abs/2508.08750
 - id: 121
   title: An axisymmetric shock breakout indicated by prompt polarized emission from the type II supernova 2024ggi
   authors: Y. Yang et al. (21 authors, including M. Bulla)
