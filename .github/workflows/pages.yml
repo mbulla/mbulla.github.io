@@ -25,3 +25,22 @@ jobs:
       - name: Build CV
         working-directory: cv
         run: |
+          pdflatex -interaction=nonstopmode -halt-on-error cv.tex
+          pdflatex -interaction=nonstopmode -halt-on-error cv.tex
+          mkdir -p ../public/assets
+          cp cv.pdf ../public/assets/cv-mattia-bulla.pdf
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
