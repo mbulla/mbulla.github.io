@@ -1,5 +1,5 @@
 ---
-title: Exploring stellar explosions.
+title: When stars go bang at night
 eyebrow: Astrophysics · University of Ferrara
 description: "Understanding supernovae and kilonovae through models and observations."
 ---
