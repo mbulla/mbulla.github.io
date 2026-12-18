@@ -1,0 +1,216 @@
+- date: 2026-03
+  date_label: Mar 2026
+  year: 2026
+  title: 'Beyond 17gfo: kilonovae from (long) GRBs and how to find them'
+  venue: 'ABETE: Avalanche of Bright Sources Towards the ET Era, Sexten, Italy.'
+  invited: true
+- date: 2025-10
+  date_label: Oct 2025
+  year: 2025
+  title: 'Let there be light: Illuminating neutron star mergers with radiative transfer simulations'
+  venue: Seminar at University of Turku, Finland (online).
+  invited: true
+- date: 2024-11
+  date_label: Nov 2024
+  year: 2024
+  title: 'Let there be light: Illuminating neutron star mergers with radiative transfer simulations'
+  venue: Explosive Astro Seminar at UC Berkeley, USA (online).
+  invited: true
+- date: 2024-06
+  date_label: Jun 2024
+  year: 2024
+  title: Where is the dust? Estimating the location of dust in [some] Type Ia supernovae
+  venue: EAS Special Session 32 “Thermonuclear Supernovae from Explosion Physics to Cosmology”, Padova, Italy.
+  invited: true
+- date: 2024-04
+  date_label: Apr 2024
+  year: 2024
+  title: 'Let there be light: modelling neutron star mergers at the dawn of a multi-messenger gravitational-wave era'
+  venue: Seminar at the Osservatorio Astronomico d’Abruzzo, Teramo, Italy.
+  invited: true
+- date: 2024-02
+  date_label: Feb 2024
+  year: 2024
+  title: Modelling of jet-ejecta interaction in BNS mergers
+  venue: A thinkshop on Fast-evolving extragalactic transients, Bormio, Italy.
+  invited: true
+- date: 2024-02
+  date_label: Feb 2024
+  year: 2024
+  title: 'Let there be light: modelling kilonovae in a multi-messenger gravitational-wave era'
+  venue: Physics Colloquia, University of Ferrara, Ferrara, Italy.
+  invited: true
+- date: 2023-11
+  date_label: Nov 2023
+  year: 2023
+  title: 'Let there be light: illuminating neutron star mergers with radiative transfer simulations'
+  venue: Seminar at the School of Physics and Astronomy, Birmingham, UK.
+  invited: true
+- date: 2023-09
+  date_label: Sep 2023
+  year: 2023
+  title: 'Let there be light: illuminating neutron star mergers with radiative transfer simulations'
+  venue: Seminar at the Department of Astronomy, Stockholm University, Sweden.
+  invited: true
+- date: 2023-07
+  date_label: Jul 2023
+  year: 2023
+  title: 'Let there be light: illuminating neutron star mergers with the radiative transfer code POSSIS'
+  venue: ELEMENTS workshop, Bad Nauheim, Germany.
+  invited: true
+- date: 2023-05
+  date_label: May 2023
+  year: 2023
+  title: The critical role of nuclear heating rates, thermalization efficiencies and opacities for kilonova modelling and parameter inference
+  venue: Ready, set, go! Preparing for the O4 LIGO-Virgo-KAGRA observing run, Berlin, Germany.
+  invited: true
+- date: 2022-11
+  date_label: Nov 2022
+  year: 2022
+  title: 'Let there be light: illuminating neutron star mergers with kilonova modelling'
+  venue: 'GW Universe Workshop6: Electromagnetic follow-up Strategy (EM-GW), Systematics in Parameter Estimation (PE), and Prospects of GRB/Kilonova modeling, Seoul, South Korea (Online).'
+  invited: true
+- date: 2022-10
+  date_label: Oct 2022
+  year: 2022
+  title: Modelling kilonovae from neutron star mergers with POSSIS
+  venue: Remnants of neutron-star mergers - Connecting hydrodynamics models to nuclear, neutrino and kilonova physics, Darmstadt, Germany.
+  invited: true
+- date: 2022-09
+  date_label: Sep 2022
+  year: 2022
+  title: Shedding light on the geometry of neutron star merger with kilonova polarimetry
+  venue: Astrophysical Polarimetry in the Time-Domain Era, Lecco, Italy.
+  invited: true
+- date: 2022-05
+  date_label: May 2022
+  year: 2022
+  title: 'Let there be light: Kilonovae from radiative transfer simulations of neutron star mergers'
+  venue: The r-process and the nuclear EOS after LIGO-Virgo’s third observing run, Seattle, USA.
+  invited: false
+- date: 2022-02
+  date_label: Feb 2022
+  year: 2022
+  title: 'Let there be light: illuminating neutron star mergers with radiative transfer simulations'
+  venue: Seminar at the University of Ferrara, Italy.
+  invited: true
+- date: 2021-11
+  date_label: Nov 2021
+  year: 2021
+  title: 'Let there be light: illuminating kilonovae with the radiative transfer code POSSIS'
+  venue: 'IAU Symposium 363: Neutron Star Astrophysics At The Crossroads: Magnetars And The Multimessenger Revolution (Online).'
+  invited: false
+- date: 2021-05
+  date_label: May 2021
+  year: 2021
+  title: Shedding light on the geometry of compact object mergers with kilonova polarimetry
+  venue: 'Looking at the polarized Universe: past, present, and future, Heraklion, Greece.'
+  invited: false
+- date: 2021-03
+  date_label: Mar 2021
+  year: 2021
+  title: 'Let there be light: illuminating kilonovae with POSSIS'
+  venue: Virtual Seminar at the Hebrew University of Jerusalem.
+  invited: true
+- date: 2021-01
+  date_label: Jan 2021
+  year: 2021
+  title: 'Let there be light: modelling kilonovae with POSSIS'
+  venue: Webinar for the ENGRAVE collaboration.
+  invited: true
+- date: 2021-01
+  date_label: Jan 2021
+  year: 2021
+  title: 'Let there be light: illuminating NS-NS and BH-NS mergers with POSSIS'
+  venue: Virtual Seminar for the GRANDMA collaboration, recording available on Youtube.
+  invited: true
+- date: 2020-11
+  date_label: Nov 2020
+  year: 2020
+  title: 'On the origin of Type Ia supernovae: a long-standing mystery about progenitor(s) and explosion mechanism(s)'
+  venue: OKC colloquium, Stockholm, Sweden.
+  invited: true
+- date: 2020-11
+  date_label: Nov 2020
+  year: 2020
+  title: 'Characterising the first few days: young Type Ia SNe from the Zwicky Transient Facility'
+  venue: Progress in Astrophysics with Type-Ia Supernovae RAS Specialist Discussion Meeting, Edinburgh, UK (Online).
+  invited: false
+- date: 2020-09
+  date_label: Sep 2020
+  year: 2020
+  title: Measuring the Hubble Constant with kilonovae
+  venue: Astronomy seminar at Nordita, Stockholm, Sweden.
+  invited: true
+- date: 2020-05
+  date_label: May 2020
+  year: 2020
+  title: 'Young Type Ia supernovae from ZTF: characterizing the first few days'
+  venue: Astronomy seminar at Nordita, Stockholm, Sweden.
+  invited: true
+- date: 2019-12
+  date_label: Dec 2019
+  year: 2019
+  title: 'White dwarf deflagration for Type Iax supernovae: polarization signatures'
+  venue: 14th Wuerzburg Winter Workshop in Heidelberg, Heidelberg, Germany.
+  invited: true
+- date: 2019-10
+  date_label: Oct 2019
+  year: 2019
+  title: Shedding light on the geometry of kilonovae with possis
+  venue: Seminar, Merate, Italy.
+  invited: true
+- date: 2019-08
+  date_label: Aug 2019
+  year: 2019
+  title: Where is the dust? Estimating the location of dust in [some] Type Ia supernovae
+  venue: The progenitors of Type Ia supernovae, Lijiang, China.
+  invited: true
+- date: 2019-05
+  date_label: May 2019
+  year: 2019
+  title: Shedding light on the geometry of kilonovae with linear polarimetry
+  venue: 'Neutron star and black hole binary mergers: the first results of the LIGO-Virgo era, RAS Specialist meeting, London, United Kingdom.'
+  invited: false
+- date: 2019-02
+  date_label: Feb 2019
+  year: 2019
+  title: Shedding light on the geometry of kilonovae
+  venue: Seminar, Caltech, Pasadena, USA.
+  invited: true
+- date: 2018-04
+  date_label: Apr 2018
+  year: 2018
+  title: On the location of dust in Type Ia supernovae
+  venue: New advances in NIR type Ia supernova science, Pittsburgh, USA.
+  invited: true
+- date: 2018-01
+  date_label: Jan 2018
+  year: 2018
+  title: Polarization as a test for multi-dimensional explosion models of Type Ia supernovae
+  venue: Supernovae - From Simulations to Observations and Nucleosynthetic Fingerprints, Bad Honnef, Germany.
+  invited: false
+- date: 2017-06
+  date_label: Jun 2017
+  year: 2017
+  title: Observations of white dwarf - white dwarf mergers [in the Type Ia supernova context]
+  venue: The Physics of Extreme-Gravity Stars, Stockholm, Sweden.
+  invited: true
+- date: 2016-12
+  date_label: Dec 2016
+  year: 2016
+  title: Polarization spectral synthesis for Type Ia supernova explosion models
+  venue: 11th Wuerzburg Winter Workshop, Heidelberg, Germany.
+  invited: true
+- date: 2015-06
+  date_label: Jun 2015
+  year: 2015
+  title: Polarization spectral synthesis for Type Ia supernova explosion models
+  venue: EWASS 2015, La Laguna, Spain.
+  invited: false
+- date: 2014-09
+  date_label: Sep 2014
+  year: 2014
+  title: Theoretical Modelling of Type Ia polarization spectra
+  venue: 'Type Ia Supernovae: progenitors, explosions, and cosmology, Chicago, USA.'
+  invited: false

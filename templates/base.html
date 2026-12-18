@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · {{ site.name }}</title>
+  <meta name="description" content="{{ page.description or site.description }}">
+  <meta name="theme-color" content="#17645e">
+  <meta property="og:title" content="{{ page.title }} · {{ site.name }}">
+  <meta property="og:description" content="{{ page.description or site.description }}">
+  <meta property="og:type" content="{{ 'article' if post else 'website' }}">
+  {% if canonical %}<link rel="canonical" href="{{ canonical }}"><meta property="og:url" content="{{ canonical }}"><meta property="og:image" content="{{ site.site_url }}/assets/mattia-bulla.jpg">{% endif %}
+  <link rel="icon" href="{{ root }}assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ root }}assets/style.css">
+  <script src="{{ root }}assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="{{ root }}index.html">Mattia Bulla</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
+      <nav id="main-nav" aria-label="Main navigation">
+        {% for key, label, file in navigation %}<a href="{{ root }}{{ file }}" {% if active == key %}aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
+      </nav>
+    </div>
+  </header>
+  <div class="page-layout">
+    <aside class="profile" aria-label="About Mattia Bulla">
+      <a href="{{ root }}about.html" tabindex="-1" aria-hidden="true"><img class="portrait" src="{{ root }}assets/mattia-bulla.jpg" alt="" width="600" height="690"></a>
+      <div class="profile-details">
+        <p class="profile-name">{{ site.name }}</p>
+        <p class="profile-role">Associate Professor<br> in Astrophysics</p>
+        <p class="affiliation">{{ site.institution }}<br><span>{{ site.location }}</span></p>
+        <a class="email" href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <div class="profile-links"><a href="{{ site.ads_url }}">ADS ↗</a><a href="{{ site.arxiv_url }}">arXiv ↗</a><a href="{{ site.github_url }}">GitHub ↗</a></div>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div class="page-heading"><p class="eyebrow">{{ page.eyebrow }}</p><h1>{{ page.title }}</h1></div>
+      {% block before_content %}{% endblock %}
+      {% if post %}<p class="post-meta"><time datetime="{{ post.date }}">{{ post.date_label }}</time><span> / </span>{{ post.category }}</p>{% endif %}
+      <div class="prose {% if active == 'home' %}intro{% endif %}">{{ body | safe }}</div>
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+  <footer class="site-footer"><div><span>© {{ year }} Mattia Bulla</span><span>{{ site.department }} · {{ site.institution }}</span><a href="{{ root }}about.html#contact">Get in touch ↗</a></div></footer>
+</body>
+</html>

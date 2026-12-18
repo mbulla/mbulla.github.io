@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.DS_Store
+public/
+test-public/
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.pdf

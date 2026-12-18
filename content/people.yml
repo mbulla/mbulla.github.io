@@ -1,0 +1,75 @@
+- name: Mattia Bulla
+  role: Associate Professor
+  status: current
+  photo: assets/mattia-bulla.jpg
+  description: Supernovae, kilonovae, radiative transfer and spectropolarimetry.
+  url: about.html
+- name: Giacomo Dolcetti
+  role: PhD student
+  status: current
+  period: November 2026–present
+  photo: assets/giacomo-dolcetti.jpg
+  description: 'University of Ferrara.'
+- name: Megha Das
+  role: PhD student
+  status: current
+  period: November 2025–present
+  photo: assets/megha-das.png
+  description: 'University of Ferrara'
+- name: Boyang Guo
+  role: Visiting PhD student
+  status: current
+  period: October 2025–present
+  photo: assets/boyang-guo.png
+  description: 'PhD student at Yunnan Observatories, visiting Ferrara for a two-year internship'
+- name: Hannah Wichern
+  role: Externally co-advised PhD student
+  status: current
+  period: January 2025–present
+  photo: assets/hannah-wichern.jpg
+  description: 'DTU Space, Denmark.'
+- name: Giacomo Dolcetti
+  role: MSc student
+  status: alumni
+  period: 2026
+  description: 'University of Ferrara. Then PhD student in my group'
+- name: Leandro Recanatini
+  role: BSc student
+  status: alumni
+  period: 2026
+  description: 'University of Ferrara'
+- name: Sergio Fini
+  role: MSc student
+  status: alumni
+  period: 2024
+  description: 'University of Ferrara. Co-advisor'
+- name: Nikhil Biju
+  role: MSc student
+  status: alumni
+  period: 2023
+  description: 'IISER Thiruvananthapuram.'
+- name: Lowri Mathias
+  role: MSc student
+  status: alumni
+  period: 2022
+  description: 'University of Bath. Then PhD student at the University of Bath'
+- name: Panos Charalampopoulos
+  role: Visiting PhD student
+  status: alumni
+  period: 2021
+  description: 'DTU Space, Denmark. Research internship in Stockholm'
+- name: Antoine Maillot
+  role: MSc student
+  status: alumni
+  period: 2020
+  description: 'ENS Paris-Saclay'
+- name: Lina Issa
+  role: MSc student
+  status: alumni
+  period: 2019–2020
+  description: 'ENS Paris-Saclay'
+- name: Rohit Shekar
+  role: MSc student
+  status: alumni
+  period: 2018
+  description: 'BITS, India. '
